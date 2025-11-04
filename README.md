@@ -14,3 +14,4 @@
 - ทำ backtest
 - ประเมินสัญญาณล่าสุดและแสดงผลการซื้อ/ขาย (dry-run)
 # binance-ml-auto-trader
+# binance-ml-auto-trader
