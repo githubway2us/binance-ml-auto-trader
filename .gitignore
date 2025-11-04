@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+.envrc
+
+# Logs and data
+*.log
+trade_log.json
+
+# Model and temporary files
+models/
+trained_model.pkl
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+
+# Sensitive configs
+config.json
